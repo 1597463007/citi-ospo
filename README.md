@@ -36,7 +36,7 @@ We welcome you to:
 - Help expand and make our resources accessible to a diverse audience
 - Discuss how these resources have helped you
 
-Please review our [contribution guidelines](https://github.com/Citi/.github/blob/main/CONTRIBUTING.md) to get started 👍
+Please review our [contribution guidelines](https://github.com/Citi/.github/blob/main/CONTRIBUTING.md) to get started.
 
 ## Code of Conduct
 
